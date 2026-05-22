@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+*.db
+.DS_Store
+
+# Node
+node_modules/
+dist/
+.env.local
+.env.production
+
+# HuggingFace model cache
+.cache/
+huggingface/
+
+# IDE
+.vscode/
+.idea/
+venv/  
+node_modules/  
+dist/  
+.env 
