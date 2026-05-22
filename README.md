@@ -2,11 +2,8 @@
 
 An enterprise-grade, full-stack web application designed to ingest, parse, and dynamically categorize unstructured text documents using state-of-the-art Natural Language Inference (NLI) deep learning architectures.
 
-### 🌐 Live Production Demo
 
-👉 **[Launch Interactive Web Interface](https://www.google.com/search?q=https://doc-classifier-backend.onrender.com)**
 
----
 
 # 📋 Architectural Overview
 
